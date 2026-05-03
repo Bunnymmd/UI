@@ -1,0 +1,6 @@
+{
+  "name": "Design Studio UI Generator",
+  "description": "An AI-powered generator that builds beautiful UI components and web pages using Tailwind CSS and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
